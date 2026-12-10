@@ -676,6 +676,7 @@ return array (
   'intlcal_get_now',
   'intlcal_get_available_locales',
   'intlcal_get',
+  'intlcal_get_temporal_month_code',
   'intlcal_get_time',
   'intlcal_set_time',
   'intlcal_add',

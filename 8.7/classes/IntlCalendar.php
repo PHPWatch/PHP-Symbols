@@ -1023,6 +1023,20 @@ return array (
       'is_protected' => false,
       'is_private' => false,
     ),
+    'getTemporalMonthCode' => 
+    array (
+      'name' => 'getTemporalMonthCode',
+      'class' => 'IntlCalendar',
+      'parameters' => 
+      array (
+      ),
+      'return_type' => 'string|false',
+      'has_return_type' => true,
+      'is_static' => false,
+      'is_public' => true,
+      'is_protected' => false,
+      'is_private' => false,
+    ),
     'getTime' => 
     array (
       'name' => 'getTime',
@@ -1675,7 +1689,7 @@ return array (
   - Properties [0] {
   }
 
-  - Methods [43] {
+  - Methods [44] {
     Method [ <internal:intl, ctor> private method __construct ] {
 
       - Parameters [0] {
@@ -1852,6 +1866,13 @@ return array (
       - Parameters [0] {
       }
       - Tentative return [ int ]
+    }
+
+    Method [ <internal:intl> public method getTemporalMonthCode ] {
+
+      - Parameters [0] {
+      }
+      - Return [ string|false ]
     }
 
     Method [ <internal:intl> public method getTime ] {
