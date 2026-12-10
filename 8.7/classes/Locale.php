@@ -117,6 +117,15 @@ return array (
       'isFinal' => false,
       'type' => 'string',
     ),
+    'COMPOSE_ADD_KEYWORDS' => 
+    array (
+      'value' => 1,
+      'toString' => 'Constant [ public int COMPOSE_ADD_KEYWORDS ] { 1 }
+',
+      'visibility' => 1,
+      'isFinal' => false,
+      'type' => 'int',
+    ),
   ),
   'methods' => 
   array (
@@ -518,6 +527,16 @@ return array (
           'has_default_value_constant' => false,
           'default_value_constant' => NULL,
         ),
+        'flags' => 
+        array (
+          'position' => 1,
+          'name' => 'flags',
+          'type' => 'int',
+          'is_optional' => true,
+          'has_default_value' => true,
+          'has_default_value_constant' => false,
+          'default_value_constant' => NULL,
+        ),
       ),
       'return_type' => NULL,
       'has_return_type' => false,
@@ -812,7 +831,7 @@ return array (
   'extension' => 'intl',
   'toString' => 'Class [ <internal:intl> class Locale ] {
 
-  - Constants [10] {
+  - Constants [11] {
     Constant [ public int ACTUAL_LOCALE ] { 0 }
     Constant [ public int VALID_LOCALE ] { 1 }
     Constant [ public null DEFAULT_LOCALE ] {  }
@@ -823,6 +842,7 @@ return array (
     Constant [ public string VARIANT_TAG ] { variant }
     Constant [ public string GRANDFATHERED_LANG_TAG ] { grandfathered }
     Constant [ public string PRIVATE_TAG ] { private }
+    Constant [ public int COMPOSE_ADD_KEYWORDS ] { 1 }
   }
 
   - Static properties [0] {
@@ -942,8 +962,9 @@ return array (
 
     Method [ <internal:intl> static public method composeLocale ] {
 
-      - Parameters [1] {
+      - Parameters [2] {
         Parameter #0 [ <required> array $subtags ]
+        Parameter #1 [ <optional> int $flags = 0 ]
       }
       - Tentative return [ string|false ]
     }

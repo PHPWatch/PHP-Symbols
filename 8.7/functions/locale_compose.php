@@ -33,8 +33,9 @@ return array (
   'extension' => 'intl',
   'toString' => 'Function [ <internal:intl> function locale_compose ] {
 
-  - Parameters [1] {
+  - Parameters [2] {
     Parameter #0 [ <required> array $subtags ]
+    Parameter #1 [ <optional> int $flags = 0 ]
   }
   - Return [ string|false ]
 }

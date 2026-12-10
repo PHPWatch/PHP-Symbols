@@ -174,6 +174,7 @@ return array (
     'grapheme_str_split' => 'grapheme_str_split',
     'grapheme_levenshtein' => 'grapheme_levenshtein',
     'grapheme_strrev' => 'grapheme_strrev',
+    'grapheme_str_pad' => 'grapheme_str_pad',
     'grapheme_extract' => 'grapheme_extract',
     'idn_to_ascii' => 'idn_to_ascii',
     'idn_to_utf8' => 'idn_to_utf8',

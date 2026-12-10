@@ -335,6 +335,20 @@ return array (
       'is_protected' => false,
       'is_private' => false,
     ),
+    'getAllowedLocales' => 
+    array (
+      'name' => 'getAllowedLocales',
+      'class' => 'Spoofchecker',
+      'parameters' => 
+      array (
+      ),
+      'return_type' => 'string',
+      'has_return_type' => true,
+      'is_static' => false,
+      'is_public' => true,
+      'is_protected' => false,
+      'is_private' => false,
+    ),
     'setChecks' => 
     array (
       'name' => 'setChecks',
@@ -354,6 +368,20 @@ return array (
       ),
       'return_type' => NULL,
       'has_return_type' => false,
+      'is_static' => false,
+      'is_public' => true,
+      'is_protected' => false,
+      'is_private' => false,
+    ),
+    'getChecks' => 
+    array (
+      'name' => 'getChecks',
+      'class' => 'Spoofchecker',
+      'parameters' => 
+      array (
+      ),
+      'return_type' => 'int',
+      'has_return_type' => true,
       'is_static' => false,
       'is_public' => true,
       'is_protected' => false,
@@ -425,6 +453,20 @@ return array (
         ),
       ),
       'return_type' => 'void',
+      'has_return_type' => true,
+      'is_static' => false,
+      'is_public' => true,
+      'is_protected' => false,
+      'is_private' => false,
+    ),
+    'getAllowedChars' => 
+    array (
+      'name' => 'getAllowedChars',
+      'class' => 'Spoofchecker',
+      'parameters' => 
+      array (
+      ),
+      'return_type' => 'string',
       'has_return_type' => true,
       'is_static' => false,
       'is_public' => true,
@@ -586,7 +628,7 @@ return array (
   - Properties [0] {
   }
 
-  - Methods [11] {
+  - Methods [14] {
     Method [ <internal:intl, ctor> public method __construct ] {
 
       - Parameters [0] {
@@ -620,12 +662,26 @@ return array (
       - Tentative return [ void ]
     }
 
+    Method [ <internal:intl> public method getAllowedLocales ] {
+
+      - Parameters [0] {
+      }
+      - Return [ string ]
+    }
+
     Method [ <internal:intl> public method setChecks ] {
 
       - Parameters [1] {
         Parameter #0 [ <required> int $checks ]
       }
       - Tentative return [ void ]
+    }
+
+    Method [ <internal:intl> public method getChecks ] {
+
+      - Parameters [0] {
+      }
+      - Return [ int ]
     }
 
     Method [ <internal:intl> public method setRestrictionLevel ] {
@@ -650,6 +706,13 @@ return array (
         Parameter #1 [ <optional> int $patternOptions = 0 ]
       }
       - Return [ void ]
+    }
+
+    Method [ <internal:intl> public method getAllowedChars ] {
+
+      - Parameters [0] {
+      }
+      - Return [ string ]
     }
 
     Method [ <internal:intl> public method getSkeleton ] {

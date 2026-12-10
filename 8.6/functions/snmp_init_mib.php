@@ -34,7 +34,7 @@ return array (
   'toString' => 'Function [ <internal:snmp> function snmp_init_mib ] {
 
   - Parameters [1] {
-    Parameter #0 [ <required> ?string $mibdirs ]
+    Parameter #0 [ <optional> ?string $mibdirs = null ]
   }
   - Return [ void ]
 }

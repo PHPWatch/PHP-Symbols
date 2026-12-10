@@ -78,6 +78,20 @@ return array (
       'is_protected' => false,
       'is_private' => false,
     ),
+    'toSkeleton' => 
+    array (
+      'name' => 'toSkeleton',
+      'class' => 'IntlNumberFormatter',
+      'parameters' => 
+      array (
+      ),
+      'return_type' => 'string|false',
+      'has_return_type' => true,
+      'is_static' => false,
+      'is_public' => true,
+      'is_protected' => false,
+      'is_private' => false,
+    ),
     'format' => 
     array (
       'name' => 'format',
@@ -160,11 +174,18 @@ return array (
   - Properties [0] {
   }
 
-  - Methods [4] {
+  - Methods [5] {
     Method [ <internal:intl, ctor> private method __construct ] {
 
       - Parameters [0] {
       }
+    }
+
+    Method [ <internal:intl> public method toSkeleton ] {
+
+      - Parameters [0] {
+      }
+      - Return [ string|false ]
     }
 
     Method [ <internal:intl> public method format ] {

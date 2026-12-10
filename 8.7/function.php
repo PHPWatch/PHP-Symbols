@@ -785,6 +785,7 @@ return array (
   'grapheme_str_split',
   'grapheme_levenshtein',
   'grapheme_strrev',
+  'grapheme_str_pad',
   'grapheme_extract',
   'idn_to_ascii',
   'idn_to_utf8',

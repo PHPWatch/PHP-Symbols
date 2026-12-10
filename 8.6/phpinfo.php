@@ -28,7 +28,7 @@ Calendar support => enabled
 
 Core
 
-PHP Version => 8.6.1-dev
+PHP Version => 8.6.2-dev
 
 Directive => Local Value => Master Value
 allow_url_fopen => On => On
@@ -138,7 +138,7 @@ ctype functions => enabled
 curl
 
 cURL support => enabled
-cURL Information => 8.23.1-DEV
+cURL Information => 8.24.0-DEV
 Age => 11
 Features
 AsynchDNS => Yes
@@ -386,7 +386,7 @@ mbstring.substitute_character => no value => no value
 mysqli
 
 MysqlI Support => enabled
-Client API library version => mysqlnd 8.6.1-dev
+Client API library version => mysqlnd 8.6.2-dev
 Active Persistent Links => 0
 Inactive Persistent Links => 0
 Active Links => 0
@@ -407,7 +407,7 @@ mysqli.rollback_on_cached_plink => Off => Off
 mysqlnd
 
 mysqlnd => enabled
-Version => mysqlnd 8.6.1-dev
+Version => mysqlnd 8.6.2-dev
 Compression => supported
 core SSL => supported
 extended SSL => supported
@@ -481,7 +481,7 @@ Flavour => freetds
 pdo_mysql
 
 PDO Driver for MySQL => enabled
-Client API version => mysqlnd 8.6.1-dev
+Client API version => mysqlnd 8.6.2-dev
 
 Directive => Local Value => Master Value
 pdo_mysql.default_socket => /tmp/mysql.sock => /tmp/mysql.sock
@@ -543,7 +543,7 @@ POSIX support => enabled
 
 random
 
-Version => 8.6.1-dev
+Version => 8.6.2-dev
 
 readline
 
@@ -733,8 +733,8 @@ Startup => OK
 Shared memory model => mmap
 Cache hits => 0
 Cache misses => 1
-Used memory => 9179808
-Free memory => 125037920
+Used memory => 9049984
+Free memory => 125167744
 Wasted memory => 0
 Interned Strings Used memory => 2668360
 Interned Strings Free memory => 5720248
