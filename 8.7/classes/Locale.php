@@ -239,6 +239,82 @@ return array (
       'is_protected' => false,
       'is_private' => false,
     ),
+    'getISO3Language' => 
+    array (
+      'name' => 'getISO3Language',
+      'class' => 'Locale',
+      'parameters' => 
+      array (
+        'locale' => 
+        array (
+          'position' => 0,
+          'name' => 'locale',
+          'type' => 'string',
+          'is_optional' => false,
+          'has_default_value' => false,
+          'has_default_value_constant' => false,
+          'default_value_constant' => NULL,
+        ),
+      ),
+      'return_type' => 'string',
+      'has_return_type' => true,
+      'is_static' => true,
+      'is_public' => true,
+      'is_protected' => false,
+      'is_private' => false,
+    ),
+    'getISO3Country' => 
+    array (
+      'name' => 'getISO3Country',
+      'class' => 'Locale',
+      'parameters' => 
+      array (
+        'locale' => 
+        array (
+          'position' => 0,
+          'name' => 'locale',
+          'type' => 'string',
+          'is_optional' => false,
+          'has_default_value' => false,
+          'has_default_value_constant' => false,
+          'default_value_constant' => NULL,
+        ),
+      ),
+      'return_type' => 'string',
+      'has_return_type' => true,
+      'is_static' => true,
+      'is_public' => true,
+      'is_protected' => false,
+      'is_private' => false,
+    ),
+    'getISOLanguages' => 
+    array (
+      'name' => 'getISOLanguages',
+      'class' => 'Locale',
+      'parameters' => 
+      array (
+      ),
+      'return_type' => 'array',
+      'has_return_type' => true,
+      'is_static' => true,
+      'is_public' => true,
+      'is_protected' => false,
+      'is_private' => false,
+    ),
+    'getISOCountries' => 
+    array (
+      'name' => 'getISOCountries',
+      'class' => 'Locale',
+      'parameters' => 
+      array (
+      ),
+      'return_type' => 'array',
+      'has_return_type' => true,
+      'is_static' => true,
+      'is_public' => true,
+      'is_protected' => false,
+      'is_private' => false,
+    ),
     'getKeywords' => 
     array (
       'name' => 'getKeywords',
@@ -848,7 +924,7 @@ return array (
   - Static properties [0] {
   }
 
-  - Static methods [23] {
+  - Static methods [27] {
     Method [ <internal:intl> static public method getDefault ] {
 
       - Parameters [0] {
@@ -886,6 +962,36 @@ return array (
         Parameter #0 [ <required> string $locale ]
       }
       - Tentative return [ ?string ]
+    }
+
+    Method [ <internal:intl> static public method getISO3Language ] {
+
+      - Parameters [1] {
+        Parameter #0 [ <required> string $locale ]
+      }
+      - Return [ string ]
+    }
+
+    Method [ <internal:intl> static public method getISO3Country ] {
+
+      - Parameters [1] {
+        Parameter #0 [ <required> string $locale ]
+      }
+      - Return [ string ]
+    }
+
+    Method [ <internal:intl> static public method getISOLanguages ] {
+
+      - Parameters [0] {
+      }
+      - Return [ array ]
+    }
+
+    Method [ <internal:intl> static public method getISOCountries ] {
+
+      - Parameters [0] {
+      }
+      - Return [ array ]
     }
 
     Method [ <internal:intl> static public method getKeywords ] {

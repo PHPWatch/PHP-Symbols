@@ -351,7 +351,7 @@ ldap.max_links => Unlimited => Unlimited
 lexbor
 
 Lexbor support => active
-Lexbor version => 2.7.0
+Lexbor version => 3.1.0
 
 libxml
 
@@ -735,8 +735,8 @@ Cache misses => 1
 Used memory => 9049984
 Free memory => 125167744
 Wasted memory => 0
-Interned Strings Used memory => 2671784
-Interned Strings Free memory => 5716824
+Interned Strings Used memory => 2672392
+Interned Strings Free memory => 5716216
 Cached scripts => 1
 Cached keys => 2
 Max keys => 16229

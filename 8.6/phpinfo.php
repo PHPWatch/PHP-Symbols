@@ -349,7 +349,7 @@ ldap.max_links => Unlimited => Unlimited
 lexbor
 
 Lexbor support => active
-Lexbor version => 2.7.0
+Lexbor version => 3.1.0
 
 libxml
 
