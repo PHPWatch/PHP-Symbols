@@ -19,6 +19,6 @@ return array (
     array (
     ),
   ),
-  'value' => '10.47 2025-10-21',
+  'value' => '10.49 2026-09-28',
   'extension' => 'pcre',
 );

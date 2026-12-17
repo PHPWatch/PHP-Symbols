@@ -203,7 +203,7 @@ hunspell => Hunspell Provider => /usr/lib/x86_64-linux-gnu/enchant-2/enchant_hun
 exif
 
 EXIF Support => enabled
-EXIF Version => 7.2.34-70+ubuntu24.04.1+deb.sury.org+1
+EXIF Version => 7.2.34-75+debsuryorg24.04.1+1
 Supported EXIF Version => 0220
 Supported filetypes => JPEG, TIFF
 Multibyte decoding support using mbstring => enabled
@@ -768,7 +768,7 @@ session
 
 Session Support => enabled
 Registered save handlers => files user 
-Registered serializer handlers => php_serialize php php_binary wddx 
+Registered serializer handlers => php_serialize php php_binary 
 
 Directive => Local Value => Master Value
 session.auto_start => Off => Off
@@ -883,11 +883,11 @@ Revision => $Id: 73c7c7668de72405a739f837dc62fd6ce8e5eba6 $
 
 sysvsem
 
-Version => 7.2.34-70+ubuntu24.04.1+deb.sury.org+1
+Version => 7.2.34-75+debsuryorg24.04.1+1
 
 sysvshm
 
-Version => 7.2.34-70+ubuntu24.04.1+deb.sury.org+1
+Version => 7.2.34-75+debsuryorg24.04.1+1
 
 tidy
 
@@ -903,11 +903,6 @@ tidy.default_config => no value => no value
 tokenizer
 
 Tokenizer Support => enabled
-
-wddx
-
-WDDX Support => enabled
-WDDX Session Serializer => enabled
 
 xml
 

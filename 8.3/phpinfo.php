@@ -485,8 +485,8 @@ pcntl support => enabled
 pcre
 
 PCRE (Perl Compatible Regular Expressions) Support => enabled
-PCRE Library Version => 10.47 2025-10-21
-PCRE Unicode Version => 16.0.0
+PCRE Library Version => 10.49 2026-09-28
+PCRE Unicode Version => 17.0.0
 PCRE JIT Support => enabled
 PCRE JIT Target => x86 64bit (little endian + unaligned)
 
@@ -978,7 +978,7 @@ Network Infrastructure => Daniel P. Brown
 Windows Infrastructure => Alex Schoenmaker
 
                              Debian Packaging                             
-Ondřej Surý
+DEB.SURY.ORG, an Ondřej Surý project
 
 PHP License
 This program is free software; you can redistribute it and/or modify
