@@ -203,7 +203,7 @@ hunspell => Hunspell Provider => /usr/lib/x86_64-linux-gnu/enchant-2/enchant_hun
 exif
 
 EXIF Support => enabled
-EXIF Version => 7.0.33-101+debsuryorg24.04.1+1
+EXIF Version => 7.0.33-102+debsuryorg24.04.1+1
 Supported EXIF Version => 0220
 Supported filetypes => JPEG,TIFF
 
@@ -696,7 +696,7 @@ ODBC Connection Pooling => Enabled, strict matching
 pdo_pgsql
 
 PDO Driver for PostgreSQL => enabled
-PostgreSQL(libpq) Version => 16.15 (Ubuntu 16.15-0ubuntu0.24.04.1)
+PostgreSQL(libpq) Version => 16.16 (Ubuntu 16.16-0ubuntu0.24.04.1)
 Module version => 7.0.33
 Revision =>  $Id: cffaf82eabbf77d05dd06589b673fe0e69bc87ab $ 
 
@@ -708,8 +708,8 @@ SQLite Library => 3.45.1
 pgsql
 
 PostgreSQL Support => enabled
-PostgreSQL(libpq) Version => 16.15 (Ubuntu 16.15-0ubuntu0.24.04.1)
-PostgreSQL(libpq)  => PostgreSQL 16.15 (Ubuntu 16.15-0ubuntu0.24.04.1) on x86_64-pc-linux-gnu, compiled by gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, 64-bit
+PostgreSQL(libpq) Version => 16.16 (Ubuntu 16.16-0ubuntu0.24.04.1)
+PostgreSQL(libpq)  => PostgreSQL 16.16 (Ubuntu 16.16-0ubuntu0.24.04.1) on x86_64-pc-linux-gnu, compiled by gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, 64-bit
 Multibyte character support => enabled
 SSL support => enabled
 Active Persistent Links => 0
@@ -884,11 +884,11 @@ Revision => $Id: dfb999763f95bfe9609fae60b4e07a492888ec7c $
 
 sysvsem
 
-Version => 7.0.33-101+debsuryorg24.04.1+1
+Version => 7.0.33-102+debsuryorg24.04.1+1
 
 sysvshm
 
-Version => 7.0.33-101+debsuryorg24.04.1+1
+Version => 7.0.33-102+debsuryorg24.04.1+1
 
 tidy
 

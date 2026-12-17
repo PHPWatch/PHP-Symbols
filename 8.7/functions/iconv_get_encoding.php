@@ -11,7 +11,7 @@ return array (
     'keywords' => 
     array (
     ),
-    'deprecated' => false,
+    'deprecated' => true,
     'resources' => 
     array (
       0 => 
@@ -31,7 +31,7 @@ return array (
     'nullable' => false,
   ),
   'extension' => 'iconv',
-  'toString' => 'Function [ <internal:iconv> function iconv_get_encoding ] {
+  'toString' => 'Function [ <internal, deprecated:iconv> function iconv_get_encoding ] {
 
   - Parameters [1] {
     Parameter #0 [ <optional> string $type = "all" ]
@@ -39,4 +39,19 @@ return array (
   - Return [ array|string|false ]
 }
 ',
+  'attributes' => 
+  array (
+    '__self' => 
+    array (
+      0 => 
+      array (
+        'attribute' => 'Deprecated',
+        'params' => 
+        array (
+          'since' => '8.7',
+          'message' => 'use internal_encoding, input_encoding, and output_encoding INI settings instead',
+        ),
+      ),
+    ),
+  ),
 );
