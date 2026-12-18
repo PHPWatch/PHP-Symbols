@@ -131,7 +131,6 @@ zend.max_allowed_stack_size => 0 => 0
 zend.multibyte => Off => Off
 zend.reserved_stack_size => 0 => 0
 zend.script_encoding => no value => no value
-zend.signal_check => Off => Off
 
 ctype
 
@@ -735,8 +734,8 @@ Cache misses => 1
 Used memory => 9049984
 Free memory => 125167744
 Wasted memory => 0
-Interned Strings Used memory => 2672392
-Interned Strings Free memory => 5716216
+Interned Strings Used memory => 2672344
+Interned Strings Free memory => 5716264
 Cached scripts => 1
 Cached keys => 2
 Max keys => 16229

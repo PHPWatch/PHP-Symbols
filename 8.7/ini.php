@@ -705,13 +705,6 @@ return array (
       'builtin_default_value' => NULL,
       'access' => 7,
     ),
-    'zend.signal_check' => 
-    array (
-      'global_value' => '0',
-      'local_value' => '0',
-      'builtin_default_value' => '0',
-      'access' => 4,
-    ),
   ),
   'date' => 
   array (

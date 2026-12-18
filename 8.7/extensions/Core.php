@@ -328,6 +328,5 @@ return array (
     'zend.multibyte' => '0',
     'zend.reserved_stack_size' => '0',
     'zend.script_encoding' => NULL,
-    'zend.signal_check' => '0',
   ),
 );
