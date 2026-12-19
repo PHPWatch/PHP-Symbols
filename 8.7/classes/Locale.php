@@ -897,6 +897,78 @@ return array (
       'is_protected' => false,
       'is_private' => false,
     ),
+    'getName' => 
+    array (
+      'name' => 'getName',
+      'class' => 'Locale',
+      'parameters' => 
+      array (
+        'locale' => 
+        array (
+          'position' => 0,
+          'name' => 'locale',
+          'type' => 'string',
+          'is_optional' => false,
+          'has_default_value' => false,
+          'has_default_value_constant' => false,
+          'default_value_constant' => NULL,
+        ),
+      ),
+      'return_type' => 'string|false',
+      'has_return_type' => true,
+      'is_static' => true,
+      'is_public' => true,
+      'is_protected' => false,
+      'is_private' => false,
+    ),
+    'getBaseName' => 
+    array (
+      'name' => 'getBaseName',
+      'class' => 'Locale',
+      'parameters' => 
+      array (
+        'locale' => 
+        array (
+          'position' => 0,
+          'name' => 'locale',
+          'type' => 'string',
+          'is_optional' => false,
+          'has_default_value' => false,
+          'has_default_value_constant' => false,
+          'default_value_constant' => NULL,
+        ),
+      ),
+      'return_type' => 'string|false',
+      'has_return_type' => true,
+      'is_static' => true,
+      'is_public' => true,
+      'is_protected' => false,
+      'is_private' => false,
+    ),
+    'getParent' => 
+    array (
+      'name' => 'getParent',
+      'class' => 'Locale',
+      'parameters' => 
+      array (
+        'locale' => 
+        array (
+          'position' => 0,
+          'name' => 'locale',
+          'type' => 'string',
+          'is_optional' => false,
+          'has_default_value' => false,
+          'has_default_value_constant' => false,
+          'default_value_constant' => NULL,
+        ),
+      ),
+      'return_type' => 'string|false',
+      'has_return_type' => true,
+      'is_static' => true,
+      'is_public' => true,
+      'is_protected' => false,
+      'is_private' => false,
+    ),
   ),
   'interfaces' => 
   array (
@@ -924,7 +996,7 @@ return array (
   - Static properties [0] {
   }
 
-  - Static methods [27] {
+  - Static methods [30] {
     Method [ <internal:intl> static public method getDefault ] {
 
       - Parameters [0] {
@@ -1146,6 +1218,30 @@ return array (
     }
 
     Method [ <internal:intl> static public method minimizeSubtags ] {
+
+      - Parameters [1] {
+        Parameter #0 [ <required> string $locale ]
+      }
+      - Return [ string|false ]
+    }
+
+    Method [ <internal:intl> static public method getName ] {
+
+      - Parameters [1] {
+        Parameter #0 [ <required> string $locale ]
+      }
+      - Return [ string|false ]
+    }
+
+    Method [ <internal:intl> static public method getBaseName ] {
+
+      - Parameters [1] {
+        Parameter #0 [ <required> string $locale ]
+      }
+      - Return [ string|false ]
+    }
+
+    Method [ <internal:intl> static public method getParent ] {
 
       - Parameters [1] {
         Parameter #0 [ <required> string $locale ]
