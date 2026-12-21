@@ -57,7 +57,7 @@ return array (
     'NO_NUMERIC_VALUE' => 
     array (
       'value' => -123456789.0,
-      'toString' => 'Constant [ public float NO_NUMERIC_VALUE ] { -123456789 }
+      'toString' => 'Constant [ public float NO_NUMERIC_VALUE ] { -123456789.0 }
 ',
       'visibility' => 1,
       'isFinal' => false,
@@ -7584,7 +7584,7 @@ return array (
     Constant [ public string UNICODE_VERSION ] { 15.1 }
     Constant [ public int CODEPOINT_MIN ] { 0 }
     Constant [ public int CODEPOINT_MAX ] { 1114111 }
-    Constant [ public float NO_NUMERIC_VALUE ] { -123456789 }
+    Constant [ public float NO_NUMERIC_VALUE ] { -123456789.0 }
     Constant [ public int PROPERTY_ALPHABETIC ] { 0 }
     Constant [ public int PROPERTY_BINARY_START ] { 0 }
     Constant [ public int PROPERTY_ASCII_HEX_DIGIT ] { 1 }
