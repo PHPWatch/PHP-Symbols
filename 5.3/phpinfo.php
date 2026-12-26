@@ -628,7 +628,7 @@ pcre.recursion_limit => 100000 => 100000
 PDO
 
 PDO support => enabled
-PDO drivers => firebird, mysql, odbc, pgsql, sqlite
+PDO drivers => firebird, mysql, oci, odbc, pgsql, sqlite
 
 PDO_Firebird
 
@@ -641,6 +641,10 @@ Client API version => mysqlnd 5.0.8-dev - 20102224 - $Id: 731e5b87ba42146a687c29
 
 Directive => Local Value => Master Value
 pdo_mysql.default_socket => /var/run/mysqld/mysqld.sock => /var/run/mysqld/mysqld.sock
+
+PDO_OCI
+
+PDO Driver for OCI 8 and later => enabled
 
 PDO_ODBC
 

@@ -46,6 +46,7 @@ return array (
   'PDO_Firebird',
   'mysqli',
   'pdo_mysql',
+  'PDO_OCI',
   'PDO_ODBC',
   'pgsql',
   'pdo_pgsql',
