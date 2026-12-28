@@ -180,8 +180,8 @@ date
 
 date/time support => enabled
 timelib version => 2022.14
-"Olson" Timezone Database Version => 0.system
-Timezone Database => internal
+"Olson" Timezone Database Version => 2026.6
+Timezone Database => system
 Default timezone => UTC
 
 Directive => Local Value => Master Value

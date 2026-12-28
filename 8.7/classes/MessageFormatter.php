@@ -286,6 +286,44 @@ return array (
       'is_protected' => false,
       'is_private' => false,
     ),
+    'getTimeZone' => 
+    array (
+      'name' => 'getTimeZone',
+      'class' => 'MessageFormatter',
+      'parameters' => 
+      array (
+      ),
+      'return_type' => 'IntlTimeZone|false',
+      'has_return_type' => true,
+      'is_static' => false,
+      'is_public' => true,
+      'is_protected' => false,
+      'is_private' => false,
+    ),
+    'setTimeZone' => 
+    array (
+      'name' => 'setTimeZone',
+      'class' => 'MessageFormatter',
+      'parameters' => 
+      array (
+        'timezone' => 
+        array (
+          'position' => 0,
+          'name' => 'timezone',
+          'type' => 'IntlTimeZone|DateTimeZone|string|null',
+          'is_optional' => false,
+          'has_default_value' => false,
+          'has_default_value_constant' => false,
+          'default_value_constant' => NULL,
+        ),
+      ),
+      'return_type' => 'bool',
+      'has_return_type' => true,
+      'is_static' => false,
+      'is_public' => true,
+      'is_protected' => false,
+      'is_private' => false,
+    ),
     'getErrorCode' => 
     array (
       'name' => 'getErrorCode',
@@ -364,7 +402,7 @@ return array (
   - Properties [0] {
   }
 
-  - Methods [8] {
+  - Methods [10] {
     Method [ <internal:intl, ctor> public method __construct ] {
 
       - Parameters [2] {
@@ -409,6 +447,21 @@ return array (
       - Parameters [0] {
       }
       - Tentative return [ string ]
+    }
+
+    Method [ <internal:intl> public method getTimeZone ] {
+
+      - Parameters [0] {
+      }
+      - Return [ IntlTimeZone|false ]
+    }
+
+    Method [ <internal:intl> public method setTimeZone ] {
+
+      - Parameters [1] {
+        Parameter #0 [ <required> IntlTimeZone|DateTimeZone|string|null $timezone ]
+      }
+      - Return [ bool ]
     }
 
     Method [ <internal:intl> public method getErrorCode ] {
