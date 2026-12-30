@@ -80,8 +80,8 @@ return array (
       'name' => 'report_mode',
       'class' => 'mysqli_driver',
       'type' => 'int',
-      'has_default_value' => true,
-      'default_value' => 0,
+      'has_default_value' => false,
+      'default_value' => NULL,
       'is_static' => false,
       'is_public' => true,
       'is_protected' => false,
@@ -102,10 +102,10 @@ return array (
   }
 
   - Properties [4] {
-    Property [ public string $client_info ]
-    Property [ public int $client_version ]
-    Property [ public int $driver_version ]
-    Property [ public int $report_mode = 0 ]
+    Property [ public virtual string $client_info ]
+    Property [ public virtual int $client_version ]
+    Property [ public virtual int $driver_version ]
+    Property [ public virtual int $report_mode ]
   }
 
   - Methods [0] {
@@ -115,7 +115,6 @@ return array (
   'modifiers' => 32,
   'defaultProperties' => 
   array (
-    'report_mode' => 0,
   ),
   'staticProperties' => 
   array (

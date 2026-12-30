@@ -590,16 +590,16 @@ return array (
   }
 
   - Properties [10] {
-    Property [ public string|int $affected_rows ]
-    Property [ public string|int $insert_id ]
-    Property [ public string|int $num_rows ]
-    Property [ public int $param_count ]
-    Property [ public int $field_count ]
-    Property [ public int $errno ]
-    Property [ public string $error ]
-    Property [ public array $error_list ]
-    Property [ public string $sqlstate ]
-    Property [ public int $id ]
+    Property [ public virtual string|int $affected_rows ]
+    Property [ public virtual string|int $insert_id ]
+    Property [ public virtual string|int $num_rows ]
+    Property [ public virtual int $param_count ]
+    Property [ public virtual int $field_count ]
+    Property [ public virtual int $errno ]
+    Property [ public virtual string $error ]
+    Property [ public virtual array $error_list ]
+    Property [ public virtual string $sqlstate ]
+    Property [ public virtual int $id ]
   }
 
   - Methods [20] {

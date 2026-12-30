@@ -441,11 +441,11 @@ return array (
   }
 
   - Properties [5] {
-    Property [ public int $current_field ]
-    Property [ public int $field_count ]
-    Property [ public ?array $lengths ]
-    Property [ public string|int $num_rows ]
-    Property [ public int $type ]
+    Property [ public virtual int $current_field ]
+    Property [ public virtual int $field_count ]
+    Property [ public virtual ?array $lengths ]
+    Property [ public virtual string|int $num_rows ]
+    Property [ public virtual int $type ]
   }
 
   - Methods [16] {

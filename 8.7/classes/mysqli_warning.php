@@ -117,9 +117,9 @@ return array (
   }
 
   - Properties [3] {
-    Property [ public string $message ]
-    Property [ public string $sqlstate ]
-    Property [ public int $errno ]
+    Property [ public virtual string $message ]
+    Property [ public virtual string $sqlstate ]
+    Property [ public virtual int $errno ]
   }
 
   - Methods [2] {
